@@ -27,8 +27,8 @@ An Apex Legends themed take on Minesweeper. Press **START**, then find all 13 me
 
 **Run it:** open `hearts-and-stones` as a project in Apache NetBeans with JDK 17 or later, then run it.
 
-## License and Disclaimer
+## Copyright and Disclaimer
 
-Copyright © Elmalia Jane S. Diaz. The source code is released under the [MIT License](LICENSE). The license covers the original code only, not third-party characters, names, artwork or other assets.
+Copyright © Elmalia Jane S. Diaz. All rights reserved. Please do not copy, reuse or redistribute this code without permission. This notice covers the original source code only, not third-party characters, names, artwork or other assets.
 
 These are unofficial student fan projects. Gudetama belongs to Sanrio, and Apex Legends belongs to Electronic Arts and Respawn Entertainment. The games are not affiliated with or endorsed by them.
